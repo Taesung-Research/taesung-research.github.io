@@ -6,8 +6,7 @@
 
 ## Selected Research Projects
 
-- **[VO₂ Device Fabrication and Electrical Characterization](https://taesung-research.github.io/projects/photolithography-vo2/index.html)** · Compared photoresist patterns and gold electrode geometry across development times and examined temperature-dependent current–voltage characteristics in a separate sample.
-- **Raman and Photoluminescence Analysis of MoS₂ Thin Films** · Compared Raman spectra across layer counts and analyzed temperature-dependent photoluminescence in monolayer MoS₂.
+- **ODANG** · Led an Army Signal School team that fine-tuned YOLOv8s to detect partially occluded tanks in simulated scenes.
 - **[Complex-Valued Neural Networks](https://taesung-research.github.io/projects/complex-valued-nn/index.html)** · Implemented complex- and real-valued neural networks in NumPy and compared their learning behavior on MNIST digits and Fourier features from bird calls. [Code](https://github.com/Taesung-Research/Learning-Characteristics-of-CVNN)
 
 ## Repository Structure
