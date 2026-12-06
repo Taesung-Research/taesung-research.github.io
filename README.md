@@ -6,7 +6,7 @@
 
 ## Selected Research Projects
 
-- **ODANG** · Led an Army Signal School team that fine-tuned YOLOv8s to detect partially occluded tanks in simulated scenes.
+- **ODANG** · Led an Army Signal School team that integrated partially occluded tank detection, autonomous navigation, and automated firing into a single simulated system.
 - **[Complex-Valued Neural Networks](https://taesung-research.github.io/projects/complex-valued-nn/index.html)** · Implemented complex- and real-valued neural networks in NumPy and compared their learning behavior on MNIST digits and Fourier features from bird calls. [Code](https://github.com/Taesung-Research/Learning-Characteristics-of-CVNN)
 
 ## Repository Structure
