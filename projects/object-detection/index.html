@@ -22,7 +22,7 @@
         <a href="#demo">시연</a>
         <a href="#approach">시스템 개요</a>
         <a href="#contribution">기여</a>
-        <a href="#research">연구 관심</a>
+        <a href="#research">시스템 한계</a>
       </nav>
     </div>
   </header>
@@ -68,7 +68,7 @@
         </figure>
         <section class="project-summary" aria-labelledby="summary-title">
           <h2 id="summary-title">프로젝트 요약</h2>
-          <p>시뮬레이터에서 가려진 전차를 탐지하고 자동 사격과 자율 주행을 수행하는 시스템을 구현하였다. 주행 중에는 화면상 전차의 위치 변화만으로 카메라의 이동과 전차 자체의 움직임을 구분하기 어려웠다. 전차 간 3차원 상대 위치의 변화를 해석하는 데에는 여러 시점에 걸친 관찰이 필요하다. 이 문제의식은 답변의 근거가 되는 시점과 객체 상태를 제시하는 영상 질의응답에 대한 연구 관심으로 이어졌다.</p>
+          <p>시뮬레이터에서 가려진 전차를 탐지하고 자동 사격과 자율 주행을 수행하는 시스템을 구현하였다.</p>
         </section>
       </div>
     </section>
@@ -82,7 +82,7 @@
           <li><a href="#simulation"><span>탄착 거리 측정</span></a></li>
           <li><a href="#evaluation-map"><span>자동 사격 자율주행 통합 구현</span></a></li>
           <li><a href="#contribution"><span>기여</span><strong>시스템 통합과 공동 모델 실험</strong></a></li>
-          <li><a href="#research"><span>한계와 연구 관심</span><strong>단일 프레임 검출에서 영상의 시공간 추론으로</strong></a></li>
+          <li><a href="#research"><span>시스템 한계</span></a></li>
         </ol>
       </nav>
       <article class="project-body" aria-label="프로젝트 본문">
@@ -308,19 +308,12 @@
 
         <section class="cvnn-section research-section" id="research" aria-labelledby="occlusion-research-title">
           <header data-cvnn-reveal>
-            <p class="cvnn-eyebrow">한계와 연구 관심</p>
-            <h2 id="occlusion-research-title">단일 프레임 검출에서 영상의 시공간 추론으로</h2>
+            <h2 id="occlusion-research-title">시스템 한계</h2>
           </header>
           <div class="research-flow">
-            <section class="research-step" aria-labelledby="system-limits-title">
-              <h3 id="system-limits-title">시스템 한계</h3>
+            <div class="research-step" id="system-limits-title">
               <p id="project-observation-limit">모델의 bounding box는 각 프레임에서 검출한 전차의 2차원 위치를 나타낸다. 주행 중에는 카메라의 이동과 상대 전차의 움직임이 모두 화면상의 위치를 변화시키므로, 단일 프레임 검출만으로는 전차 간 3차원 상대 위치를 일관되게 추정하기 어렵다. 실제 시연에서도 조준각을 여러 차례 보정하였으며, 사전에 정한 규칙만으로는 예상하지 못한 상황 변화에 대응하는 데 한계가 있었다.</p>
-            </section>
-            <span class="research-arrow" aria-hidden="true"></span>
-            <section class="research-step" aria-labelledby="research-interest-title">
-              <h3 id="research-interest-title">연구 관심 발전</h3>
-              <p id="grounded-video-qa"><strong>어느 시점의 어떤 객체 상태가 답변을 뒷받침하는가?</strong> 긴 영상에서 객체의 움직임이나 공간 관계를 묻는 질문은 한 장면만으로 답하기 어려운 경우가 있다. 후속 연구에서는 시각언어모델(VLM)이 처리할 수 있는 프레임 수가 제한된 상황에서, 질문에 필요한 시점을 선택하고 해당 장면의 객체 상태를 답변의 근거로 제시하는 방법을 탐구하고자 한다.</p>
-            </section>
+            </div>
           </div>
         </section>
       </article>
